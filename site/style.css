@@ -1,0 +1,83 @@
+/* Asdale Dynamics - AI Reselling Guide site styles */
+:root {
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --bg: #ffffff;
+  --soft: #f9fafb;
+  --line: #e5e7eb;
+  --accent: #0f6bff;
+  --accent-hover: #0b57cc;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+a { color: var(--accent); text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+header {
+  background: var(--soft);
+  border-bottom: 1px var(--line);
+  padding: 1rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.5rem; }
+.site-title { margin: 0; font-size: 1.25rem; font-weight: 700; color: var(--ink); }
+.site-title a { color: var(--ink); text-decoration: none; }
+.site-tag { margin: 0; font-size: 0.875rem; color: var(--muted); }
+
+nav { margin-top: 0.5rem; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: 0.95rem; }
+nav a:hover { color: var(--accent); }
+
+main { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+h1 { font-size: 2rem; margin: 0 0 0.5rem; line-height: 1.25; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.75rem; border-bottom: 1px var(--line); padding-bottom: 0.35rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+p { margin: 0 0 1rem; }
+ul, ol { margin: 0.5rem 0 1rem 1.5rem; }
+li { margin-bottom: 0.35rem; }
+
+code { background: var(--soft); border: 1px var(--line); border-radius: 4px; padding: 0.15rem 0.4rem; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.9em; }
+pre { background: var(--soft); border: 1px var(--line); border-radius: 6px; padding: 1rem; overflow-x: auto; margin: 1rem 0; }
+pre code { background: transparent; border: none; padding: 0; font-size: inherit; }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px var(--line); padding: 0.5rem 0.75rem; text-align: left; font-size: 0.95rem; }
+th { background: var(--soft); font-weight: 600; }
+
+.checklist { list-style: none; margin: 1rem 0; padding: 0; }
+.checklist li { display: flex; align-items: start; gap: 0.5rem; margin-bottom: 0.5rem; }
+.checklist input { width: 1rem; height: 1rem; margin-top: 0.15rem; flex-shrink: 0; }
+
+.prompt { background: #f3f4f6; border-left: 4px solid var(--accent); padding: 0.75rem 1rem; margin: 1rem 0; border-radius: 0 6px 6px 0; }
+.prompt p { margin: 0 0 0.5rem; }
+.prompt p:last-child { margin-bottom: 0; }
+
+.example { background: var(--soft); border: 1px var(--line); border-radius: 6px; padding: 0.75rem 1rem; margin: 1rem 0; }
+.example p { margin: 0; }
+
+.credit { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px var(--line); font-size: 0.875rem; color: var(--muted); }
+
+footer { border-top: 1px var(--line); padding: 1.5rem; font-size: 0.875rem; color: var(--muted); background: var(--soft); }
+.footer-inner { max-width: 900px; margin: 0 auto; }
+
+@media print {
+  body { background: #ffffff; }
+  header, footer { display: none; }
+  main { max-width: 100%; padding: 0; }
+  a { text-decoration: none; color: inherit; }
+  .prompt, .example { border: 1px var(--line); break-inside: avoid; }
+}

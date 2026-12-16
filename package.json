@@ -1,0 +1,10 @@
+{
+  "name": "ai-reselling-guide",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Beginner manual for eBay and Amazon resellers using AI to write listings, research prices, and draft buyer messages. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/test.js"
+  }
+}
